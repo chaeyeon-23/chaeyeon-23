@@ -1,16 +1,27 @@
 ## Hi there 👋
 
-<!--
-**chaeyeon-23/chaeyeon-23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 👋 Hi, I'm Chaeyeon
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Financial Mathematics Student  
+💻 Interested in Fintech
+
+---
+
+## 🚀 Projects
+
+- 🦕 DINOSAVE – Saving rate based financial fitness service
+- 🎬 OTT AI Service – AI-based viewing analysis platform
+  
+
+---
+
+## 🛠 Tech Stack
+
+Python / HTML / C
+
+---
+
+## 📫 Contact
+
+- GitHub: https://github.com/chaeyeon-23
